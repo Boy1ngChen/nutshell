@@ -41,7 +41,7 @@ Only tools touch the machine; the view and the contract write nothing but nutshe
 
 ## Where the code lives
 
-`main.go` hands the command line and the bundled skills to `internal/cmd`, which has one file per command (`rulescmd.go` runs `nutshell rules`); tests sit beside the code they test. Every other folder under `internal/` is one package, named after what it does; the tree groups them by the three layers above. `skills/` holds the skills compiled into the binary.
+`main.go` hands the command line and the bundled skills to `internal/cmd`, which has one file per command (`rulescmd.go` runs `nutshell rules`); tests sit beside the code they test. Every other folder under `internal/` is one package, named after what it does; the tree groups them by the three layers above. `skills/` holds the skills compiled into the binary. A release binary carries its tag, set at build time; `nutshell version` prints it, or the tag `go install` recorded, or `dev` for a build from a checkout.
 
 ```
 main.go          starts internal/cmd with the bundled skills
