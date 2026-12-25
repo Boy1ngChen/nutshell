@@ -53,6 +53,9 @@ internal/
   shared:        cfgfile credfile ensure (used by several tools)
   agent's view:  manifest check tool starter
 skills/          the skills shipped inside the binary
+.github/workflows/ci.yml
+                 tests every push to main; for a v* tag, builds the four
+                 release binaries and publishes them with a checksum file
 ```
 
 ## Tools and name cards
