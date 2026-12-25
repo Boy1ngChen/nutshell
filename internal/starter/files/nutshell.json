@@ -1,0 +1,11 @@
+{
+  "nutshell": 1,
+  "sections": [
+    {"tool": "need", "section": {"programs": ["git"]}},
+    {"tool": "register", "section": {"sources": [{"name": "setup", "kind": "content"}]}},
+    {"tool": "rules", "section": {"source": "setup", "path": "rules/global.md", "agents": ["claude", "codex", "agy"]}},
+    {"tool": "setting", "section": {"settings": {"review.order": null}, "codex_rules": []}},
+    {"tool": "skill", "section": {"skills": [], "bundled": true}},
+    {"tool": "workdir", "section": {"sibling_of": "setup", "name": "agent-work"}}
+  ]
+}
